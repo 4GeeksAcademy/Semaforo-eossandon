@@ -9,3 +9,44 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+
+.semaforo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 300px;
+    width: 100px;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+.luz_rojo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: red;
+    margin: 10px;
+}
+
+.luz_amarillo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: yellow;
+    margin: 10px;
+}
+
+.luz_verde{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: green;
+    margin: 10px;
+
+}
+
+.brillo{
+    box-shadow: 0px 0px 9px 20px white;
+}
